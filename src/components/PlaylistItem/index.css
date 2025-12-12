@@ -1,0 +1,59 @@
+.list-item-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  list-style-type: none;
+}
+
+.playlist-image {
+  height: 90px;
+  width: 140px;
+  margin-right: 20px;
+}
+.image-name-container {
+  display: flex;
+  align-items: center;
+  width: 500px;
+}
+
+.name-genre-container {
+  display: flex;
+  flex-direction: column;
+  font-family: 'Roboto';
+  color: #ffffff;
+}
+
+.name {
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 3px;
+}
+.genre {
+  color: #3b82f6;
+  font-size: 20px;
+  font-weight: 500;
+}
+.duration-button-container {
+  display: flex;
+  align-items: center;
+}
+.duration {
+  font-family: 'Roboto';
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 700;
+  margin-right: 50px;
+}
+
+.delete-button {
+  background-color: transparent;
+  outline: none;
+  cursor: pointer;
+  border: none;
+}
+
+.delete-icon {
+  height: 20px;
+  width: 20px;
+  color: #ffffff;
+}

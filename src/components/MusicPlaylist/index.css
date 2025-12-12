@@ -1,0 +1,74 @@
+.app-container {
+  background-color: #152850;
+  min-height: 100vh;
+}
+
+.top-container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/music-playlist/music-playlist-Edsheeran-bg.png');
+  display: flex;
+  height: 450px;
+  background-size: cover;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding-left: 110px;
+}
+
+.heading {
+  font-family: 'Roboto';
+  color: #ffffff;
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.side-heading {
+  font-family: 'Roboto';
+  color: #ffffff;
+  font-size: 27px;
+  font-weight: 500;
+}
+
+.headingAndSearchBarContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-left: 50px;
+  margin-right: 50px;
+}
+
+.input-element {
+  color: #cbd5e1;
+  background-color: transparent;
+  border: none;
+  outline: none;
+}
+
+.search-bar {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  border: 1px solid #ffffff;
+  border-radius: 6px;
+  width: 300px;
+  height: 40px;
+  cursor: pointer;
+  outline: none;
+  padding: 12px;
+}
+.search-icon {
+  height: 15px;
+  width: 15px;
+  color: #ffffff;
+}
+.empty-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.playlist-items-container {
+  padding: 0;
+  margin-left: 50px;
+  margin-right: 50px;
+}
